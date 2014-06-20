@@ -7,7 +7,7 @@
 
 ## Ver0.12
 **CHANGE/FIX**
-* Dispaly Error info if fail to access database
+* Dispaly error message if fail to access database
 * Change structure of project files
 * Update build tools
 * Fix start-fail if tag list open
