@@ -5,3 +5,9 @@
 * First item in list-view not selected anymore after start
 * Display locale's date if custom datatime format not set
 
+## Ver0.12
+**CHANGE/FIX**
+* Dispaly Error info if fail to access database
+* Change structure of project files
+* Update build tools
+* Fix start-fail if tag list open
