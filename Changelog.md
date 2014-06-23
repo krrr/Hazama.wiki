@@ -12,6 +12,7 @@
 * Fix "can't completely clear formatted diary's format"
 * Fix "context-menu of editor unusable"
 * Fix editor quick moving
+
 **NEW**
 * Add new icon to menu of diary list
 * Display icons from system in context-menu if possible
