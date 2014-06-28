@@ -4,6 +4,7 @@
 * Filter and search will not be cleared after diary saved
 * First item in list-view not selected anymore after start
 * Display locale's date if custom datatime format not set
+* Fix vertical misalignment of time and title (in Main List) when different fonts set
 
 ## Ver0.13
 **CHANGE/FIX**
