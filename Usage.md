@@ -12,7 +12,7 @@
 * Ctrl+W: close without saving
 * Ctrl+S: save and close
 
-### Customize by Qt StyleSheet
+### Customize by Qt StyleSheet(QSS)
 If there is a file named "custom.qss" in program's root directory, it will be loaded. Broken QSS file will cause broken apperance.
 
 * How to disable the "XXX diaries" above Diary List: Append
