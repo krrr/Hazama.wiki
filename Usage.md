@@ -1,4 +1,4 @@
-#### Shortcuts
+### Shortcuts
 **Main List**
 
 * F7: select Randomly
