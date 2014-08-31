@@ -9,6 +9,8 @@
 **NEW**
 * New shortcut for searching
 
+***
+
 ### Ver0.14
 **CHANGE/FIX**
 * Improve performance on searching and filtering by tag
@@ -16,6 +18,8 @@
 * First item in list-view not selected anymore after start
 * Display locale's date if custom datatime format not set
 * Fix vertical misalignment of time and title (in Main List) when different fonts set
+
+***
 
 ### Ver0.13
 **CHANGE/FIX**
@@ -28,6 +32,8 @@
 **NEW**
 * Add new icon to menu of diary list
 * Display icons from system in context-menu if possible
+
+***
 
 ### Ver0.12
 **CHANGE/FIX**
