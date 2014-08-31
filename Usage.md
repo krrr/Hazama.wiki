@@ -4,6 +4,7 @@
 * F7: select Randomly
 * F9: toggle Tag List
 * Ctrl+N: create new diary
+* Esc: clear search box
 
 **Editor**
 
