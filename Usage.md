@@ -4,6 +4,7 @@
 * F7: select Randomly
 * F9: toggle Tag List
 * Ctrl+N: create new diary
+* Ctrl+M: open Heat map
 * Esc: clear search box
 
 **Editor**
