@@ -1,3 +1,13 @@
+### Ver0.2
+**CHANGE/FIX**
+
+**NEW**
+* HeatMap
+* Tag rename function
+* Option to hide counts in Tag List
+
+***
+
 ### Ver0.15
 **CHANGE/FIX**
 * Display ... when there are too many tags to show in an entry of Main List
