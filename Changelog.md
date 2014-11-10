@@ -3,8 +3,9 @@
 * The color of title and datetime in entry of Main List will respect system theme setting
 * Change menu type of sorting selection menu
 * Fix that title in entry of Main List may elide too much
+
 **NEW**
-* HeatMap
+* HeatMap (use shortcut to open, no button)
 * Tag rename function
 * Option to hide counts in Tag List
 
