@@ -1,3 +1,15 @@
+### Ver0.21
+**CHANGE/FIX**
+* Search not case-sensitive anymore
+* Fix broken export function
+* Auto indent now support FULL-WIDTH-SPACE
+
+**NEW**
+* Japanese translation
+
+
+***
+
 ### Ver0.2
 **CHANGE/FIX**
 * The color of title and datetime in entry of Main List will respect system theme setting
