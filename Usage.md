@@ -15,7 +15,25 @@
 * Ctrl+S: save and close
 
 ### Customize by Qt StyleSheet(QSS)
-If there is a file named "custom.qss" in program's root directory, it will be loaded. Broken QSS file will cause broken apperance.
+If there is a file named "custom.qss" in program's root directory, it will be loaded. Broken QSS file will cause broken apperance. Simply copy these code into the file should work.
 
-* How to disable the "XXX diaries" above Diary List: Append
-`QLabel#countLabel {max-height: 0px;}` to QSS.
+* Disable the "XXX diaries" above Diary List
+
+    ```css
+    QLabel#countLabel {max-height: 0px;}
+    ```
+
+* Editor background and transparent edit area
+
+    ```css
+    QWidget#editor {
+        background-color: none;  /* replace none with something like #FFFFFF, rgb(1,1,1) */
+        background-image: none;  /* like url(1.jpg), relative path to app's root directory */
+    }
+    QWidget#editor #tagEditor, #titleEditor, #textEditor {
+        background-color: rgba(255, 255, 255, 155);
+    }
+    QWidget#editor #tagEditor:focus, #titleEditor:focus, #textEditor:focus {
+        background-color: rgba(255, 255, 255, 200);
+    }
+    ```
