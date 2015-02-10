@@ -28,7 +28,6 @@ If there is a file named "custom.qss" in program's root directory, it will be lo
     ```css
     QWidget#editor {
         background-color: none;  /* replace none with something like #FFFFFF, rgb(1,1,1) */
-        background-image: none;  /* like url(1.jpg), relative path to app's root directory */
     }
     QWidget#editor #tagEditor, #titleEditor, #textEditor {
         background-color: rgba(255, 255, 255, 155);
