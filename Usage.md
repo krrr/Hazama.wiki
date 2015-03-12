@@ -4,7 +4,7 @@
 * F7: select Randomly
 * F9: toggle Tag List
 * Ctrl+N: create new diary
-* Ctrl+M: open Heat map
+* Ctrl+M: open Heat Map
 * Esc: clear search box
 
 **Editor**
@@ -23,7 +23,7 @@ If there is a file named "custom.qss" in program's root directory, it will be lo
     QLabel#countLabel {max-height: 0px;}
     ```
 
-* Editor background and transparent edit area
+* Editor background and transparent edit area (included in theme colorful)
 
     ```css
     QWidget#editor {
