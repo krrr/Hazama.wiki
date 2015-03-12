@@ -9,7 +9,7 @@
 
 **Editor**
 
-* Ctrl+Tab or Mouse Forward: move to next diary in list (available when only one editor open)
+* Ctrl+Tab or Mouse Forward: move to next diary in list (available when only one editor open and not modified)
 * Ctrl+Shift+Tab or Mouse Back: move to previous diary in list (same as above)
 * Ctrl+W: close without saving
 * Ctrl+S: save and close
