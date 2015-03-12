@@ -1,7 +1,7 @@
 ### Shortcuts
 **Main List**
 
-* F7: select Randomly
+* F7: select randomly
 * F9: toggle Tag List
 * Ctrl+N: create new diary
 * Ctrl+M: open Heat Map
