@@ -1,3 +1,17 @@
+### Ver0.3
+**CHANGE/FIX**
+* Add toolbar button for the Heat Map
+* Show warning and exit on opening a diary book that is already open
+* minor bug fixes
+
+**NEW**
+* New theme "colorful" (more beautiful(?) but not designed all by myself[...](https://dribbble.com/shots/294493-Inbox-Looking-for-color-scheme))
+* Show program information in settings
+* Add mouse navigation button support
+
+
+***
+
 ### Ver0.21
 **CHANGE/FIX**
 * Search not case-sensitive anymore
