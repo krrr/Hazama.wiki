@@ -5,7 +5,7 @@
 * F9: toggle Tag List
 * Ctrl+N: create new diary
 * Ctrl+M: open Heat Map
-* Esc: clear search box
+* Standard shortcuts: tab switching, find
 
 **Editor**
 
