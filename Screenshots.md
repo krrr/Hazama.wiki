@@ -1,7 +1,5 @@
-### Introduction
-![english](https://raw.githubusercontent.com/krrr/pages/gh-pages/images/other_intro.png)
+![main window](https://raw.githubusercontent.com/krrr/pages/gh-pages/images/hazama.png)
 
-### New theme in v0.3
 ![colorful](https://raw.githubusercontent.com/krrr/pages/gh-pages/images/v0.3-colorful.png)
-### Chinese example
-![chinese](https://raw.githubusercontent.com/krrr/pages/gh-pages/images/new_intro.png)
+
+(new theme in v0.3)
