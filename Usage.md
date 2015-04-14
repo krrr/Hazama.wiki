@@ -23,7 +23,7 @@ If there is a file named "custom.qss" in program's root directory, it will be lo
     QLabel#countLabel {max-height: 0px;}
     ```
 
-* Editor background and transparent edit area (included in theme colorful)
+* Change editor background or make edit area transparent (included in theme colorful)
 
     ```css
     QWidget#editor {
@@ -35,4 +35,9 @@ If there is a file named "custom.qss" in program's root directory, it will be lo
     QWidget#editor #tagEditor:focus, #titleEditor:focus, #textEditor:focus {
         background-color: rgba(255, 255, 255, 200);
     }
+    ```
+
+* Let toolbar of main window respect system theme
+    ```css
+    QMainWindow QToolBar {background: none;}
     ```
