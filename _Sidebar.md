@@ -1,1 +1,0 @@
-[back to HP](http://krrr.github.io/hazama)
