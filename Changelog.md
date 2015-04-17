@@ -3,7 +3,7 @@
 * Fix agly bug of Heat Map
 * Change program information in settings
 * Change Application title of Japanese translation
-* Fix intolerable low speed of opening very thick diary book
+* Fix low speed of opening very thick diary book
 
 
 ### Ver0.3
