@@ -7,6 +7,8 @@
 * Change APP data path and add -portable switch
 
 
+***
+
 ### Ver0.3
 **CHANGE/FIX**
 * Add toolbar button for the Heat Map
