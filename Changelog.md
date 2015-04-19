@@ -2,8 +2,9 @@
 **CHANGE/FIX**
 * Fix agly bug of Heat Map
 * Change program information in settings
-* Change Application title of Japanese translation
+* Change APP title of Japanese translation
 * Fix low speed of opening very thick diary book
+* Change APP data path and add -portable switch
 
 
 ### Ver0.3
