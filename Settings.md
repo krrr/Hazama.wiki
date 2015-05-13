@@ -1,10 +1,10 @@
-Hazama will read its config file under `%APPDATA%\Hazama`(Windows) or `$HOME/.config/Hazama`(Linux).
+Hazama will read its config & data under `%APPDATA%\Hazama`(Windows) or `$HOME/.config/Hazama`(Linux).
 If `-portable` option is specified, it will read under the path of application.
-(For v3.0 and below: it always act as if -portable specified)
+(v3.0 and below always act as if -portable specified)
 
 ### Command line options
 * **-portable**: see the first line of this page
-* **-stylesheet** file-path: override internal style sheets
+* **-stylesheet** _file-path_: override internal style sheets
 * standard options from Qt
 
 ### Options in config.ini
