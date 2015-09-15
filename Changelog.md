@@ -1,10 +1,11 @@
 ### Ver0.40
 **CHANGE/FIX**
 * Add _limited_ HiDPI support (some icon blurred & not work on multiple monitors with different DPI)
+* Minor bug fixes
 
 **NEW**
 * PKGBUILD for archlinux
-* background of toolbar can be the same as title bar's (Windows only, and not intended to work with aero glass)
+* Background of toolbar can be the same as title bar's (Windows only, and not intended to work with aero glass)
 
 ***
 
@@ -23,7 +24,7 @@
 **CHANGE/FIX**
 * Add toolbar button for the Heat Map
 * Show warning and exit on opening a diary book that is already open
-* minor bug fixes
+* Minor bug fixes
 
 **NEW**
 * New theme "colorful" (more beautiful(?) but not designed all by myself[...](https://dribbble.com/shots/294493-Inbox-Looking-for-color-scheme))
