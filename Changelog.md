@@ -1,3 +1,13 @@
+### Ver0.40
+**CHANGE/FIX**
+* Add _limited_ HiDPI support (some icon blurred & not work on multiple monitors with different DPI)
+
+**NEW**
+* PKGBUILD for archlinux
+* background of toolbar can be the same as title bar's (Windows only, and not intended to work with aero glass)
+
+***
+
 ### Ver0.31
 **CHANGE/FIX**
 * Fix agly bug of Heat Map
@@ -20,7 +30,6 @@
 * Show program information in settings
 * Add mouse navigation button support
 
-
 ***
 
 ### Ver0.21
@@ -31,7 +40,6 @@
 
 **NEW**
 * Japanese translation
-
 
 ***
 
