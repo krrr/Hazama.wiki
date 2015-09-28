@@ -11,7 +11,7 @@
 
 ### Ver0.31
 **CHANGE/FIX**
-* Fix agly bug of Heat Map
+* Fix bug of Heat Map
 * Change program information in settings
 * Change APP title of Japanese translation
 * Fix low speed of opening very thick diary book
