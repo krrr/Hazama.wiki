@@ -1,6 +1,6 @@
 ### Ver0.40
 **CHANGE/FIX**
-* Add _limited_ HiDPI support (some icon blurred & not work on multiple monitors with different DPI)
+* Add _limited_ HiDPI support (some icon blurred & not work on multiple monitors with different DPI & small menu icon)
 * Minor bug fixes
 
 **NEW**
