@@ -1,3 +1,15 @@
+### Ver0.41
+**CHANGE/FIX**
+* Fix small menu icon problem on HiDPI (Windows only)
+* Change scrolling behavior of main list
+* Fix inconvenient portable mode
+* Minor changes
+
+**NEW**
+* New colors for theme colorful
+
+***
+
 ### Ver0.40
 **CHANGE/FIX**
 * Add _limited_ HiDPI support (some icon blurred & not work on multiple monitors with different DPI & small menu icon)
@@ -16,7 +28,6 @@
 * Change APP title of Japanese translation
 * Fix low speed of opening very thick diary book
 * Change APP data path and add -portable switch
-
 
 ***
 
