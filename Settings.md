@@ -2,13 +2,14 @@
 1. app's path
 2. `%APPDATA%\Hazama`(Windows) or `$HOME/.config/Hazama`(Linux)
 
-Hazama will find them under those places in order. To enable portable mode, just copy your data to app's path.
+Hazama will find them under those places in order. To enable portable mode
+just copy your data from (2) to (1), or use `-portable` if you have no config yet.
 
 _(for older versions: v0.3 and below only find (1), ver0.31 and ver0.4 only_
 _find (2) when portable mode off and (1) when on)_
 
 ### Command line options
-* **-portable**: see the first line of this page
+* **-portable**: find config etc. under app's path, legacy
 * **-stylesheet** _file-path_: override internal style sheets
 * standard options from Qt
 
