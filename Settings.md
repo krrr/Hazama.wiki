@@ -1,6 +1,11 @@
-Hazama will read its config & data under `%APPDATA%\Hazama`(Windows) or `$HOME/.config/Hazama`(Linux).
-If `-portable` option is specified, it will read under the path of application.
-(v3.0 and below always act as if -portable specified)
+### Location of config & diary book
+1. app's path
+2. `%APPDATA%\Hazama`(Windows) or `$HOME/.config/Hazama`(Linux)
+
+Hazama will find them under those places in order. To enable portable mode, just copy your data to app's path.
+
+_(for older versions: v0.3 and below only find (1), ver0.31 and ver0.4 only_
+_find (2) when portable mode off and (1) when on)_
 
 ### Command line options
 * **-portable**: see the first line of this page
