@@ -1,3 +1,14 @@
+### Ver1.0.0
+**FIX/CHANGE**
+* Wrong version number scheme
+* Can't open settings (not happen when you keeping diary for two days or more)
+* Minor fixes of HiDPI
+
+**NEW**
+* New app icon
+
+***
+
 ### Ver0.41
 **CHANGE/FIX**
 * Fix small menu icon problem on HiDPI (Windows only)
