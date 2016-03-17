@@ -8,4 +8,4 @@ read old diaries.
 
 > Q: Where the name "Hazama" comes from?
 
-A song called "Innocence", and "Hazama" is a Japanese word that means "gap".
+A song called "Innocence" by Miku Hatsune: "In between the _gap_ of virtual and reality..."
