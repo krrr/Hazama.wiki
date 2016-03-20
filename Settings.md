@@ -1,5 +1,5 @@
 ### Location of config & diary book
-1. directory of the program (hazama.exe, main.py)
+1. directory of the program (hazama.exe or main.py)
 2. `%APPDATA%\Hazama` (Windows) or `$HOME/.config/Hazama` (Linux)
 
 To enable **portable mode**, create empty file `config.ini` in (1) or copy existing data from (2) to (1).
