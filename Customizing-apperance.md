@@ -1,4 +1,4 @@
-If there is a file named "custom.qss" in program's data directory, it will be loaded. Broken QSS file will cause broken apperance. Simply copy these code into the file should work.
+Hazama will load `custom.qss` under the same directory of `config.ini`. Broken QSS will cause broken appearance. Simply copy these code into the file should work.
 
 * Disable the "XXX diaries" above Diary List
 
