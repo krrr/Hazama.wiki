@@ -8,4 +8,4 @@ read old diaries.
 
 > Q: Where the name "Hazama" comes from?
 
-A song called "Innocence" by Miku Hatsune: "ヴァーチャルと現実の狭間で…"
+A song called "Innocence" by Miku Hatsune: "ヴァーチャルと現実の**狭間**で…"
