@@ -4,7 +4,7 @@ Navigation ➜
 > Q: Why it looks like note taking app or a mail client rather than diary app?
 
 Because I used to use note taking app (CintaNotes) to keep diary and think it's more convenient to
-read old diaries in a big list (than calendar navigation).
+read old diaries using a list (than choosing a date in calendar).
 
 > Q: Where the name "Hazama" comes from?
 
