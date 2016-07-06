@@ -1,6 +1,13 @@
+### Ver1.0.1
+**NEW**
+* read-only mode (prevent accidental editing of old diaries)
+* New shortcuts (←, → for editor quick moving)
+
+***
+
 ### Ver1.0.0
 **FIX/CHANGE**
-* Wrong version number scheme
+* Fix wrong version number scheme
 * Can't open settings (not happen when you keeping diary for two days or more)
 * Minor fixes of HiDPI
 
