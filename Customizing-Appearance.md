@@ -19,8 +19,3 @@ Hazama will load `custom.qss` under the same directory of `config.ini`. Broken Q
         background-color: rgba(255, 255, 255, 200);
     }
     ```
-
-* Let toolbar of main window respect system theme
-    ```css
-    QMainWindow QToolBar {background: none;}
-    ```
