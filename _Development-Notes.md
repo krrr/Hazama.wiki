@@ -6,3 +6,5 @@
 * Let PySide (It may be discontinued) be DPI completely unaware (Qt4 has limited HiDPI support) on Windows, this will cause everything blurred, but everything in correct size 
 
 **solution**: use hex editor to replace `SetProcessDPIAware` in QtGui4.dll with anything in the same length
+
+* crash & crash: http://enki-editor.org/2014/08/23/Pyqt_mem_mgmt.html
