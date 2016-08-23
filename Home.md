@@ -6,7 +6,7 @@ Navigation ➜
 Because I used to use note taking app (CintaNotes) to keep diary and think it's more convenient to
 read old diaries using a list (than choosing a date in calendar).
 
-> Q: Why so many apps with paper plane icon?
+> Q: Why there are so many apps with paper plane icon?
 
 It's from a mouse cursor of a game. I didn't know telegram, shadowsocks...
 
