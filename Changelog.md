@@ -2,6 +2,7 @@
 **NEW**
 * read-only mode (prevent accidental editing of old diaries)
 * New shortcuts (←, → for editor quick moving)
+* Auto update (disabled by default, Windows only)
 
 ***
 
