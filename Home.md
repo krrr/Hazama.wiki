@@ -1,5 +1,11 @@
 Navigation ➜
 
+### Specifications
+* Platform: Windows XP or newer, Linux
+* HiDPI support: ✔ (not per-monitor aware)
+* Languages: English, 简体中文, 日本語
+
+
 ### Q&A
 > Q: Why it looks like note taking app or a mail client rather than diary app?
 
