@@ -1,3 +1,16 @@
+### Ver1.0.3
+3rd year of Hazama 🎂🎂🎂
+
+**FIX/CHANGE**
+* Remastered tool bar icons
+
+**NEW**
+* Scrollbar of diary list marks years
+* Search options
+* Windows Font rendering enhancement plugin (MacType)
+
+***
+
 ### Ver1.0.1
 **NEW**
 * read-only mode (prevent accidental editing of old diaries)
