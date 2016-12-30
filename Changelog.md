@@ -2,6 +2,7 @@
 3rd year of Hazama 🎂🎂🎂
 
 **FIX/CHANGE**
+* Smoother diary list (no formatted preview text anymore)
 * Remastered tool bar icons
 
 **NEW**
