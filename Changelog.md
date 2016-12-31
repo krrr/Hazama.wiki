@@ -4,6 +4,7 @@
 **FIX/CHANGE**
 * Smoother diary list (no formatted preview text anymore)
 * Remastered tool bar icons
+* Dropped Windows XP support
 
 **NEW**
 * Scrollbar of diary list marks years
