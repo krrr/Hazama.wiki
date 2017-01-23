@@ -1,9 +1,10 @@
 Navigation ➜
 
 ### Specifications
-* Platform: Windows XP or newer, Linux
+* OS: Windows Vista+ (Windows XP+ for v1.0.1) / Linux
 * HiDPI support: ✔ (not per-monitor aware)
 * Languages: English, 简体中文, 日本語
+* Initial release: v0.1-beta (2014.4) 
 
 
 ### Q&A
