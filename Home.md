@@ -10,7 +10,7 @@ Navigation ➜
 ### Q&A
 > Q: I have question / suggestion
 
-Open an issue [here](https://github.com/krrr/Hazama/issues) or [email me](mailto://guogaishiwo@gmail.com)
+[Open an issue](https://github.com/krrr/Hazama/issues) or [email me](mailto://guogaishiwo@gmail.com)
 
 > Q: Why it looks like note taking app or a mail client rather than diary app?
 
