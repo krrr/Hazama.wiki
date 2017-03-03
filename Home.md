@@ -8,6 +8,10 @@ Navigation ➜
 
 
 ### Q&A
+> Q: I have question / suggestion
+
+Open an issue [here](https://github.com/krrr/Hazama/issues) or [email me](mailto://guogaishiwo@gmail.com)
+
 > Q: Why it looks like note taking app or a mail client rather than diary app?
 
 Because I used to use note taking app (CintaNotes) to keep diary and think it's more convenient to
