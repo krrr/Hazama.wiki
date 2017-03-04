@@ -5,6 +5,10 @@
 * Smoother diary list (no formatted preview text anymore)
 * Remastered tool bar icons
 * Dropped Windows XP support
+* Avoid start fail when using Linux with Python 3.6.0
+* More consistent look on different DPI
+* Animation for tag list
+* Hidden menu
 
 **NEW**
 * Scrollbar of diary list marks years
