@@ -1,4 +1,4 @@
-Navigation ➜
+                                                         Navigation ➜➜➜
 
 ### Specifications
 * OS: Windows Vista+ (Windows XP+ for v1.0.1) / Linux
