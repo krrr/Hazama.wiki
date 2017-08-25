@@ -1,3 +1,7 @@
+### Ver1.1.0
+**FIX/CHANGE**
+* faster & lower memory usage & smaller size (completely rewritten in C++)
+
 ### Ver1.0.3
 3rd year of Hazama 🎂🎂🎂
 
