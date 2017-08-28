@@ -3,6 +3,8 @@
 * Faster & Smaller size & Lower memory usage (completely rewritten in C++)
 * Fix bug that cause scrollbar marks not to hide when diary list is not sorted by time
 
+***
+
 ### Ver1.0.3
 3rd year of Hazama 🎂🎂🎂
 
