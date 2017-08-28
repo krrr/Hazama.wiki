@@ -1,4 +1,4 @@
-You may prefer fonts of Android than ones of Windows. Let's enhance it when you are using a HiDPI display (Display Scaling >= 150%). This feature is included in 1.0.3 version. You will find the option in the last page of settings window.
+You may prefer fonts of Android than ones of Windows. Let's enhance it when using a HiDPI display (requires Display Scaling >= 150%; Hazama version >= 1.0.3). You will find the option in the last page of settings window.
 
 original:
 
